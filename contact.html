@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Manu Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">Manu.</a>
+        <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="certification.html">Certifications</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="glass-card fade-in">
+            <h2>Get In Touch</h2>
+            <div class="contact-content">
+                <p class="fade-in delay-1" style="color: var(--text-secondary);">
+                    Have a question or want to work together? Feel free to reach out. I'll try my best to get back to you!
+                </p>
+                
+                <div class="fade-in delay-2" style="display: flex; gap: 2rem; margin-bottom: 2rem; flex-wrap: wrap; justify-content: center;">
+                    <a href="mailto:contact@example.com" class="btn btn-outline" style="border-radius: 10px; padding: 1rem; min-width: 150px;">
+                        <i class="fas fa-envelope" style="font-size: 1.5rem; margin-bottom: 0.5rem; color: var(--primary-color);"></i><br>
+                        Email Me
+                    </a>
+                    <a href="#" class="btn btn-outline" style="border-radius: 10px; padding: 1rem; min-width: 150px;">
+                        <i class="fab fa-linkedin" style="font-size: 1.5rem; margin-bottom: 0.5rem; color: var(--primary-color);"></i><br>
+                        LinkedIn
+                    </a>
+                    <a href="#" class="btn btn-outline" style="border-radius: 10px; padding: 1rem; min-width: 150px;">
+                        <i class="fab fa-github" style="font-size: 1.5rem; margin-bottom: 0.5rem; color: var(--primary-color);"></i><br>
+                        GitHub
+                    </a>
+                </div>
+
+                <form class="contact-form fade-in delay-3" action="mailto:contact@example.com" method="post" enctype="text/plain">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message <i class="fas fa-paper-plane" style="margin-left: 0.5rem;"></i></button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
